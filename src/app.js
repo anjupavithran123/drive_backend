@@ -38,6 +38,10 @@ app.use(
 // Optional: cookie parser if you use cookies
 app.use(cookieParser());
 
+// ✅ ADD THIS
+app.get("/", (req, res) => {
+  res.send("Backend is running 🚀");
+});
 // Routes
 app.use("/api/auth", authRoutes);
 app.use("/api/folders", folderRoutes);
